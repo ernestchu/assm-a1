@@ -1,0 +1,26 @@
+name: assm_a1
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - faiss-gpu=1.12.0
+  - pip
+  - pip:
+    - datasets
+    - torch
+    - matplotlib
+    - seaborn
+    - psutil
+    - torchtnt
+    - transformers
+    - accelerate
+    - datasets
+    - evaluate
+    - scikit-learn
+    - peft
+    - kernels
+    - triton>=3.4
+    - elasticsearch
